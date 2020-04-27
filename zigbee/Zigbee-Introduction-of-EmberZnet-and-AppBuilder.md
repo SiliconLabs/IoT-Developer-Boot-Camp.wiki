@@ -1,8 +1,7 @@
-English | [中文](Zigbee-Introduction-of-EmberZnet-and-AppBuilder-CN.md)
+English | [中文](Zigbee-Introduction-of-EmberZnet-and-AppBuilder-CN)
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>  
-&nbsp;
 
 - [1. Overview](#1-overview)
 - [2. SoC and Modules](#2-soc-and-modules)
