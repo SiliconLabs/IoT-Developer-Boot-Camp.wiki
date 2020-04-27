@@ -1,6 +1,6 @@
 ![Silicon Labs](files/logo.png)
 --------------------------------------------------------
-[Zigbee Boot Camp](Zigbee-Boot-Camp)
+[Zigbee Boot Camp](Home)
 * [Preparatory Course](Zigbee-Preparatory-Course)
 * [Introduction : Zigbee Basic](Zigbee-Introduction-of-Zigbee-Basic)
 * [Introduction : EmberZnet and AppBuilder](Zigbee-Introduction-of-EmberZnet-and-AppBuilder)
