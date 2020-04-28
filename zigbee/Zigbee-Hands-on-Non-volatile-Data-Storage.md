@@ -308,7 +308,7 @@ This hands-on is building on top of the previous three hands-on [Forming and Joi
 ## 4.3. Exercise
 ### 4.3.1. Open the Switch projects
 This hands-on is building on top of previous three hands-on. Since the Non-volatile data storage mechanism does not depend on the mesh node type, we will only demonstrate how to access the NVM3 object via token API on the Switch (router) device side, it refers to the ```Zigbee_Switch_ZR``` project.  
-Also the example projects are available in the [IoT-Developer-Boot-Camp](https://github.com/SiliconLabs/Zigbee-Boot-Camp/tree/master/zigbee) repository for your reference if any difficulty for finishing the series hands-on.  
+Also the example projects are available in the [Zigbee-Boot-Camp](https://github.com/SiliconLabs/Zigbee-Boot-Camp/tree/master/zigbee) repository for your reference if any difficulty for finishing the series hands-on.  
 
 ### 4.3.2. Create Custom Tokens
 We are going to create a header file ```custom-token.h```, and define the token name, token type and token storage in this header file.  
