@@ -304,7 +304,7 @@ EmberZNet PRO协议栈已经为协议栈本身，应用程序框架，制造数�
 ## 4.3. 实践
 ### 4.3.1. 打开Switch项目
 该实验是在前三个实验基础之上。由于非易失性数据存储机制不依赖于网络节点类型，因此我们仅仅演示如何在Switch（路由节点）设备端通过TokenAPI访问NVM3对象，即Zigbee_Switch_ZR项目。    
-如果在完成该实验过程中遇到任何困难，你可以在[IoT-Developer-Boot-Camp](https://github.com/SiliconLabs/Zigbee-Boot-Camp/tree/master/zigbee)中找到示例项目，以供参考。
+如果在完成该实验过程中遇到任何困难，你可以在[Zigbee-Boot-Camp](https://github.com/SiliconLabs/Zigbee-Boot-Camp/tree/master/zigbee)中找到示例项目，以供参考。
 
 ### 4.3.2. 创建自定义Token
 我们将创建一个头文件```custom-token.h```，并在此头文件中定义Token名称，Token类型和Token存储。
