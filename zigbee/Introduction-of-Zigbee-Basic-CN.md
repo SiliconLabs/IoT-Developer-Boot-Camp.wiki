@@ -52,7 +52,7 @@
 随着物联网（IoT）行业的发展，越来越多的无线技术应运而生。  
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/IoT-Wireless-Technologies.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/IoT-Wireless-Technologies.png">  
 </div>  
 </br>  
 
@@ -72,7 +72,7 @@ Zigbee是IoT网络（尤其是家庭自动化行业）中最流行的无线技�
 Zigbee是[Zigbee联盟](https://zigbeealliance.org/)发布和修订的开放标准。历史悠久。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Zigbee-History.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Zigbee-History.png">  
 </div>  
 </br>  
 
@@ -83,7 +83,7 @@ Zigbee是[Zigbee联盟](https://zigbeealliance.org/)发布和修订的开放标�
 Zigbee联盟是推广Zigbee技术的主要力量。这是一个开放的组织。任何公司都可以加入Zigbee联盟作为成员。Silicon Labs是Zigbee联盟的董事会成员。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Zigbee-Alliance.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Zigbee-Alliance.png">  
 </div>  
 </br>  
 
@@ -95,7 +95,7 @@ Zigbee联盟的主要三个工作是：
 2016年，Zigbee联盟发布了最新的Zigbee标准，即Zigbee 3.0。之前使用的配置文件（如Zigbee家庭自动化配置文件（ZHA），Zigbee Light Link（ZLL）等）已统一在一起。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Zigbee-Profiles.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Zigbee-Profiles.png">  
 </div>  
 </br>  
 
@@ -107,7 +107,7 @@ Zigbee联盟的主要三个工作是：
 下图阐述了协议体系结构。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Protocol-Overview.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Protocol-Overview.png">  
 </div>  
 </br>  
 
@@ -121,7 +121,7 @@ Zigbee联盟的主要三个工作是：
 Zigbee在ISM频率上工作。通信信道定义如下：
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Physical-Layer.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Physical-Layer.png">  
 </div>  
 </br>  
 
@@ -162,7 +162,7 @@ MAC层还为节点提供了一种方法，该方法可通过确认得知节点�
 下图演示了MAC帧格式：
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/MAC-Frame.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/MAC-Frame.png">  
 </div>  
 </br>  
 
@@ -197,7 +197,7 @@ IEEE-802.15.4定义了两种设备类型：
 - 终端设备，包括睡眠终端设备和非睡眠终端设备。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Device-Type.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Device-Type.png">  
 </div>  
 </br>  
 
@@ -215,8 +215,8 @@ PAN，又称个人区域网络，通过其PAN ID与其他网络分开。这是�
 
 <table>
   <tr>
-    <td><img src=files/ZB-Zigbee-Introduction-of-Zigbee-Basic/PANID-1.png border="0"></td>
-    <td><img src=files/ZB-Zigbee-Introduction-of-Zigbee-Basic/PANID-2.png border="0"></td>    
+    <td><img src=files/ZB-Introduction-of-Zigbee-Basic/PANID-1.png border="0"></td>
+    <td><img src=files/ZB-Introduction-of-Zigbee-Basic/PANID-2.png border="0"></td>    
   </tr>
 </table>
 
@@ -230,7 +230,7 @@ PAN ID由协调器在网络创建时选择。因为PAN ID是一个网络与另�
 正常的短16位PAN ID由于简短，在空中传输的所有数据包中都有包含，但64位扩展PAN ID很少通过空中传输。扩展的PAN ID对于每个PAN也是唯一的，当16位PAN ID不足以始终将一个网络与另一个网络区分开时，它基本上用作备份标准。例如，当发生PAN ID冲突并且您要通知网络中的所有设备更新PAN ID时，将网络与冲突的网络区分开的方式是，网络中的这些设备都共享相同的扩展PAN ID。扩展PAN ID极不可能发生冲突，因为与短PAN ID中的16位相比，它具有64位。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Ext-PAN-ID.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Ext-PAN-ID.png">  
 </div>  
 </br>
 
@@ -244,7 +244,7 @@ PAN ID由协调器在网络创建时选择。因为PAN ID是一个网络与另�
 节点具有短地址和长地址。长地址是IEEE分配的MAC地址或EUI-64。它是一个全球唯一的64位地址，这意味着世界上没有两个基于IEEE的无线电设备具有相同的EUI-64。通常在制造时分配。芯片在出厂之前，它们会被分配，并且它们永远不会改变。它用来区分不同的无线设备。但是因为64位是相对比较大的数据量，所以这个长地址不是经常通过空中发送的。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Node-Address.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Node-Address.png">  
 </div>  
 </br>
 
@@ -259,7 +259,7 @@ PAN ID由协调器在网络创建时选择。因为PAN ID是一个网络与另�
 每个Endpoint代表一个逻辑设备。例如，如果我们有一个带有6个插座的智能插座适配器。我们可以使用6个Endpoint来实现它，以便我们可以分别打开/关闭每个插座。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Endpoint.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Endpoint.png">  
 </div>  
 </br>
 
@@ -274,7 +274,7 @@ Endpoint ID是一个8位的值，范围从0到255。
 在每个Endpoint中，我们可以配置几个Clusters。Zigbee Cluster实际上是一种通信模型。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Cluster.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Cluster.png">  
 </div>  
 </br>
 
@@ -285,7 +285,7 @@ Endpoint ID是一个8位的值，范围从0到255。
 例如，我们需要实现一个带有两个灯泡的灯。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Cluster-Example.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Cluster-Example.png">  
 </div>  
 </br>
 
@@ -306,8 +306,8 @@ Endpoint ID是一个8位的值，范围从0到255。
 
 <table>
   <tr>
-    <td><img src=files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Network-Layer-Security-1.png border="0"></td>
-    <td><img src=files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Network-Layer-Security-2.png border="0"></td>    
+    <td><img src=files/ZB-Introduction-of-Zigbee-Basic/Network-Layer-Security-1.png border="0"></td>
+    <td><img src=files/ZB-Introduction-of-Zigbee-Basic/Network-Layer-Security-2.png border="0"></td>    
   </tr>
 </table>
 
@@ -322,7 +322,7 @@ Endpoint ID是一个8位的值，范围从0到255。
 网络层安全性是逐跳安全性。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Hop-by-Hop-Security.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Hop-by-Hop-Security.png">  
 </div>  
 </br>
 
@@ -336,7 +336,7 @@ Network Key是一个16字节的八位位组。通常，它是在网络创建时�
 在Zigbee网络中，将Network Key分发给新设备的角色称为Trust Center。有两种典型的安全模型，即集中式安全网络和分布式安全网络。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Security-Model.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Security-Model.png">  
 </div>  
 </br>
 
@@ -349,7 +349,7 @@ Network Key是一个16字节的八位位组。通常，它是在网络创建时�
 添加了帧计数器以防止重发攻击。让我们看看它是如何工作的。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Frame-Counter.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Frame-Counter.png">  
 </div>  
 </br>
 
@@ -365,7 +365,7 @@ Network Key是一个16字节的八位位组。通常，它是在网络创建时�
 应用中对传输Network Key的消息进行了加密。让我们看看应用程序层的安全性。
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/APS-Security.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/APS-Security.png">  
 </div>  
 </br>
 
@@ -384,7 +384,7 @@ Zigbee定义了一种带外配置Link key的方法。这是Install Code。
 #### 6.2.2. Install Code
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Install-Code.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Install-Code.png">  
 </div>  
 </br>
 
@@ -413,7 +413,7 @@ Install Code是16字节多项式+ 2字节CRC。
 ### 7.2. 使用已知Link Key加入
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Joining-with-Well-Known-Link-Key.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Joining-with-Well-Known-Link-Key.png">  
 </div>  
 </br>
 
@@ -429,7 +429,7 @@ Install Code是16字节多项式+ 2字节CRC。
 ### 7.3. 使用Install Code派生的Link key加入
 
 <div align="center">
-  <img src="files/ZB-Zigbee-Introduction-of-Zigbee-Basic/Joining-with-Install-Code.png">  
+  <img src="files/ZB-Introduction-of-Zigbee-Basic/Joining-with-Install-Code.png">  
 </div>  
 </br>
 
