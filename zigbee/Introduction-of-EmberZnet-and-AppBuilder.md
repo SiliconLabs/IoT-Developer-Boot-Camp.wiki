@@ -1,4 +1,4 @@
-English | [中文](Zigbee-Introduction-of-EmberZnet-and-AppBuilder-CN)
+English | [中文](Introduction-of-EmberZnet-and-AppBuilder-CN)
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>  

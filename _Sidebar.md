@@ -2,8 +2,8 @@
 --------------------------------------------------------
 [Zigbee Boot Camp](Home)
 * [Preparatory Course](Zigbee-Preparatory-Course)
-* [Introduction : Zigbee Basic](Zigbee-Introduction-of-Zigbee-Basic)
-* [Introduction : EmberZnet and AppBuilder](Zigbee-Introduction-of-EmberZnet-and-AppBuilder)
+* [Introduction : Zigbee Basic](Introduction-of-Zigbee-Basic)
+* [Introduction : EmberZnet and AppBuilder](Introduction-of-EmberZnet-and-AppBuilder)
 * [Hands on : Forming and Joining](Zigbee-Hands-on-Forming-and-Joining)
 * [Hands on : Sending on/off commands](Zigbee-Hands-on-Sending-OnOff-Commands)
 * [Hands on : Using Event](Zigbee-Hands-on-Using-Event)

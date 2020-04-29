@@ -1,4 +1,4 @@
-English | [中文](Zigbee-Introduction-of-Zigbee-Basic-CN)
+English | [中文](Introduction-of-Zigbee-Basic-CN)
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>  
