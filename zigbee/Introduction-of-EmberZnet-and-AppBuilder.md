@@ -18,12 +18,12 @@ English | [中文](Introduction-of-EmberZnet-and-AppBuilder-CN)
     - [4.2.1. Overview](#421-overview)
     - [4.2.2. Create a Zigbee Project](#422-create-a-zigbee-project)
     - [4.2.3. Configure the project](#423-configure-the-project)
-      - [4.2.3.1. "General" Tab](#4231-%22general%22-tab)
-      - [4.2.3.2. "Zigbee Stack" Tab](#4232-%22zigbee-stack%22-tab)
-      - [4.2.3.3. "ZCL Clusters" Tab](#4233-%22zcl-clusters%22-tab)
-      - [4.2.3.4. "Plugins" Tab](#4234-%22plugins%22-tab)
-      - [4.2.3.5. "Callbacks" Tab](#4235-%22callbacks%22-tab)
-      - [4.2.3.6. "Includes" Tab](#4236-%22includes%22-tab)
+      - [4.2.3.1. "General" Tab](#4231-general-tab)
+      - [4.2.3.2. "Zigbee Stack" Tab](#4232-zigbee-stack-tab)
+      - [4.2.3.3. "ZCL Clusters" Tab](#4233-zcl-clusters-tab)
+      - [4.2.3.4. "Plugins" Tab](#4234-plugins-tab)
+      - [4.2.3.5. "Callbacks" Tab](#4235-callbacks-tab)
+      - [4.2.3.6. "Includes" Tab](#4236-includes-tab)
       - [4.2.3.7. Hardware Configuration](#4237-hardware-configuration)
     - [4.2.4. Generate Project](#424-generate-project)
     - [4.2.5. Build Project](#425-build-project)
@@ -186,7 +186,7 @@ Silicon Labs' Wireless Starter Kit (WSTK) is consis of a mother board and a radi
 - Measure current
 - UART to USB converter
 
-The mother board can also used as a standalone flash-programmer and J-Link debugger to debug custom boards. As described in section 4.1 of [AN958](https://www.silabs.com/documents/public/application-notes/an958-mcu-stk-wstk-guide.pdf), it's recommended to design the 10-pin Simplicity mini debug connector on your custom board. When you start programming or debugging, you just need to connect the mini connector of the mother board to your custom board and set the "debug mode" of the mother board to "out". (You can refer to [Debugging Custom Board](Debugging-Custom-Board) for detail)
+The mother board can also used as a standalone flash-programmer and J-Link debugger to debug custom boards. As described in section 4.1 of [AN958](https://www.silabs.com/documents/public/application-notes/an958-mcu-stk-wstk-guide.pdf), it's recommended to design the 10-pin Simplicity mini debug connector on your custom board. When you start programming or debugging, you just need to connect the mini connector of the mother board to your custom board and set the "debug mode" of the mother board to "out".
 
 2. The radio board is swappable. Users can swap different radio boards to evaluate different SoC or modules.  
 
@@ -418,10 +418,49 @@ The generated application image is .s37/.hex file. You can flash them into the d
 
 #### 4.2.6. Test and Debug
 ##### 4.2.6.1. Flash Application Image
-Please refer to [Flashing Image](https://github.com/SiliconLabs/Zigbee-Boot-Camp/wiki/Flashing-Image) to flash the application image to device.
+
+Currently we have two common approaches to flash a image into a device:  
+- Use Flash Programmer
+- Use Simplicity Commander
+
+
+**Flash Programmer**
+
+Using Flash Programmer is the most common approach to flash a image into a device. You can select the generated flash image (.hex or .s37) in "Project Explorer", right click and then select "Flash to Device".  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Right-Click-Menu.png)  
+
+After that, the "Flash Programmer" will be started. There might be a pop-out window to let you choose the device if there is multiple devices connected.  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Select-Device.png)  
+
+Then you can see the main window of "Flash Programmer". By default, the file is the one you selected.
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Flash-Programer.png)  
+
+Just click "Program" button to start the programming.  
+**Note**:If you click "Erase" button, it will erase the main flash (Starting from address 0). **All data saved in the main flash such as network info, security key, etc, will be lost.**
+
+**Simplicity Commander**
+You can also use "Simplicity Commander" to flash program.  
+First, start "Simplicity Commander". Change to "Launcher" perspective, click the button ![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Tool-Icon.png) in toolbar, then select "Simplicity Commander".  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Simplicity-Commander.png)  
+
+Select file and click "Flash" button.
+
+
 
 ##### 4.2.6.2. Open Console
-Please refer to [Opening Console](https://github.com/SiliconLabs/Zigbee-Boot-Camp/wiki/Opening-Console) to start the console. You can get the output of the serial port and also run commands here.
+
+Simplicity Studio has integrated a console which is very convenient to debug the WSTK. It's quite easy to open the console. You just need to follow the steps below :  
+1. Select the WSTK from the list of the "Debug Adapters" window. Right click and select "Launch Console".  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Start-Console.png)
+
+2. Then select the "Serial 1" tab, hit enter on the console.
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Console.png)
 
 ##### 4.2.6.3. Useful Commands
 Below are some commands which are frequently used during testing and debugging.
@@ -455,7 +494,27 @@ Below are some commands which are frequently used during testing and debugging.
         - dst-endpoint - INT8U - The endpoint to send the message to
 
 ##### 4.2.6.4. Network Analyzer
-Please refer to [Network Analyzer](https://github.com/SiliconLabs/Zigbee-Boot-Camp/wiki/Network-Analyzer) to start the capture. You can also learn how to set the security keys for decoding the packets.
+Network Analyzer is very helpful to debug wireless issues. Packets over the air can be captured by the WSTK and then decoded in details.  
+
+To start a capture, you just need to follow the steps below:  
+
+1. Select the WSTK from the list of the "Debug Adapters" window. Right click and select "connect".  
+
+2. Right click again and select "Start Capture". 
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Start-Capture.png)  
+
+3. After that, Network Analyzer will be started.  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Capture.png)  
+
+4. Some of the packets might be encrypted. You will need to configure the security keys for decoding them. To configure the security keys, turn to menu "Windows"-->"Preferences":
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Security-Keys.png)  
+
+It's recommended to select the option "Save decrypton keys in ISD files", so that when you pass the ISD files to others, you don't need to pass them the security keys again.  
+
+The security keys will take place when you start the capture next time. If you have enabled the capture before setting the keys, you can save the captured packets to an ISD file and open it after the keys configured.  
 
 ## 5. Reference
 - [AN1211 Simplicity Studio V4 Installation Methods](https://www.silabs.com/documents/public/application-notes/an1121-headless-builds.pdf)

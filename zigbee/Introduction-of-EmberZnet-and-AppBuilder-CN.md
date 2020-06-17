@@ -6,33 +6,33 @@
 
 - [1. 总览](#1-总览)
 - [2. SoC和模块](#2-soc和模块)
-    - [2.1. SoCs](#21-socs)
-    - [2.2. 模块](#22-模块)
-    - [2.3. 框图](#23-框图)
+  - [2.1. SoCs](#21-socs)
+  - [2.2. 模块](#22-模块)
+  - [2.3. 框图](#23-框图)
 - [3. 软件开发套件](#3-软件开发套件)
-    - [3.1. 设计模型](#31-设计模型)
-    - [3.2. Gecko Bootloader](#32-gecko-bootloader)
-    - [3.3. EmberZnet SDK](#33-emberznet-sdk)
+  - [3.1. 设计模型](#31-设计模型)
+  - [3.2. Gecko Bootloader](#32-gecko-bootloader)
+  - [3.3. EmberZnet SDK](#33-emberznet-sdk)
 - [4. 开发工具](#4-开发工具)
-    - [4.1. 无线入门套件](#41-无线入门套件)
-    - [4.2. Simplicity IDE](#42-simplicity-ide)
-        - [4.2.1. 总览](#421-总览)
-        - [4.2.2. 创建一个Zigbee项目](#422-创建一个zigbee项目)
-        - [4.2.3. 配置项目](#423-配置项目)
-            - [4.2.3.1. "General" 选项卡](#4231-general-选项卡)
-            - [4.2.3.2. "Zigbee Stack" 选项卡](#4232-zigbee-stack-选项卡)
-            - [4.2.3.3. "ZCL CLuster" 选项卡](#4233-zcl-cluster-选项卡)
-            - [4.2.3.4. “Plugins”选项卡](#4234-plugins选项卡)
-            - [4.2.3.5. “Callbacks”选项卡](#4235-callbacks选项卡)
-            - [4.2.3.6.“Includes”选项卡](#4236includes选项卡)
-            - [4.2.3.7. 硬件配置](#4237-硬件配置)
-        - [4.2.4. 生成项目](#424-生成项目)
-        - [4.2.5. 建立项目](#425-建立项目)
-        - [4.2.6. 测试和调试](#426-测试和调试)
-            - [4.2.6.1. 烧录应用image](#4261-烧录应用image)
-            - [4.2.6.2. 打开控制台](#4262-打开控制台)
-            - [4.2.6.3. 常用的命令](#4263-常用的命令)
-            - [4.2.6.4. Network-Analyzer](#4264-network-analyzer)
+  - [4.1. 无线入门套件](#41-无线入门套件)
+  - [4.2. Simplicity IDE](#42-simplicity-ide)
+    - [4.2.1. 总览](#421-总览)
+    - [4.2.2. 创建一个Zigbee项目](#422-创建一个zigbee项目)
+    - [4.2.3. 配置项目](#423-配置项目)
+      - [4.2.3.1. "General" 选项卡](#4231-general-选项卡)
+      - [4.2.3.2. "Zigbee Stack" 选项卡](#4232-zigbee-stack-选项卡)
+      - [4.2.3.3. "ZCL CLuster" 选项卡](#4233-zcl-cluster-选项卡)
+      - [4.2.3.4. “Plugins”选项卡](#4234-plugins选项卡)
+      - [4.2.3.5. “Callbacks”选项卡](#4235-callbacks选项卡)
+      - [4.2.3.6.“Includes”选项卡](#4236includes选项卡)
+      - [4.2.3.7. 硬件配置](#4237-硬件配置)
+    - [4.2.4. 生成项目](#424-生成项目)
+    - [4.2.5. 建立项目](#425-建立项目)
+    - [4.2.6. 测试和调试](#426-测试和调试)
+      - [4.2.6.1. ##### 4.2.6.1. Flash Application Image](#4261--4261-flash-application-image)
+      - [4.2.6.2. 打开控制台](#4262-打开控制台)
+      - [4.2.6.3. 常用的命令](#4263-常用的命令)
+      - [4.2.6.4. Network-Analyzer](#4264-network-analyzer)
 - [5. 参考](#5-参考)
 
 </details>
@@ -185,7 +185,7 @@ Silicon Labs的无线入门套件（WSTK）由主板和无线电板组成。就�
 - UART转USB转换器
 
 母板还可以用作独立的闪存编程器和J-Link调试器，以调试定制板。如[AN958](https://www.silabs.com/documents/public/application-notes/an958-mcu-stk-wstk-guide.pdf)第4.1节所述，建议在自定义板上设计10管脚的Simplicity微型调试连接器。  
-开始编程或调试时，只需将主板的微型连接器连接到自定义板上，然后将主板的“调试模式”设置为“输出”即可。（有关详细信息，请参阅[调试定制板](Debugging-Custom-Board)）。
+开始编程或调试时，只需将主板的微型连接器连接到自定义板上，然后将主板的“调试模式”设置为“输出”即可。
 
 2. 开发板是可更换的。用户可以交换不同的开发板来评估不同的SoC或模块 
 
@@ -405,11 +405,52 @@ Silicons Labs建议客户在回调中添加其自定义源代码。好处是，�
 生成的应用程序image是.s37 / .hex文件。您可以将它们烧录到设备中进行测试。
 
 #### 4.2.6. 测试和调试
-##### 4.2.6.1. 烧录应用image
-请参阅[Flashing-Image](https://github.com/SiliconLabs/Zigbee-Boot-Camp/wiki/Flashing-Image)，以将应用的image烧录到装置。
+##### 4.2.6.1. ##### 4.2.6.1. Flash Application Image
+
+Simplicity Studio提供了两种烧录程序的工具:  
+- 使用 Flash Programmer
+- 使用 Simplicity Commander
+
+
+**Flash Programmer**
+
+使用Flash Programmer是开发过程中最常用的烧录程序的方式。你可以在”Project Explorer“中选择编译好的程序(.hex或者.s37)，右键，然后选择"Flash to Device".  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Right-Click-Menu.png)  
+
+之后，Flash Programer启动。如果连接有多块开发板，会弹出对话框提示你，选择要操作的开发板。  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Select-Device.png)  
+
+之后你可以看到Flash Programmer的主界面了。”File“ 字段是你选择的文件。
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Flash-Programer.png)  
+
+点击"Program"按钮，开始烧录。
+
+**注意**：如果你点击”Erase“按钮，在Flash内部从地址0开始的空间都会被擦除。所有保存在Flash中的信息，包括程序、安全密钥、网络信息等都会丢失。
+
+**Simplicity Commander**
+
+你也可以使用Simplicity Commmander来烧录程序。操作步骤如下:
+
+启动Simplicity Studio，切换到”Launcher“界面，点击工具栏的按钮![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Tool-Icon.png)，然后选择”Simplicity Commander“，然后Simplicity Commander会启动。
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Simplicity-Commander.png)  
+
+之后，选择文件并烧录。
 
 ##### 4.2.6.2. 打开控制台
-请参考[Opening-Console](https://github.com/SiliconLabs/Zigbee-Boot-Camp/wiki/Opening-Console)以启动控制台。您可以获取串行端口的输出，也可以在此处运行命令。
+
+Simplicity Studio 已经集成了一个终端控制台，你可以很方便的通过这个控制台操作开发板。只需通过如下的步骤即可打开集成的控制台：  
+1. 在Simplicity Studio界面的"Debug Adapters"窗口里面的开发板列表中，选择要启动抓包的开发板，右键，选择"Launch Console";  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Start-Console.png)
+
+2. 选择"Serial 1"选项卡，敲一下回车键即可进入控制台。
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Console.png)
+
 
 ##### 4.2.6.3. 常用的命令
 以下是一些在测试和调试期间经常使用的命令
@@ -443,7 +484,27 @@ Silicons Labs建议客户在回调中添加其自定义源代码。好处是，�
         - dst-endpoint - INT8U - 发送消息的目的endpoint
 
 ##### 4.2.6.4. Network-Analyzer
-请参考[Network Analyzer](https://github.com/SiliconLabs/Zigbee-Boot-Camp/wiki/Network-Analyzer)开始捕获。您还可以学习如何设置用于解码数据包的安全密钥。
+Network Analyzer 对于调试无线故障非常有用. 空中传输的数据包可以被WSTK板子捕捉并解码.
+
+按照如下步骤开始抓包: 
+
+1. 从"Debug Adapters" 窗口板子列表中选中正确的WSTK板子. 鼠标右键点击, 在弹出菜单里选择"connect".  
+
+2. 再次右键点击并选择"Start Capture". 
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Start-Capture.png)  
+
+3. 然后Network Analyzer开始工作.  
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Capture.png)  
+
+4. 有些数据包是被加密过的. 你需要设置好的密钥来解析这些加密的数据包. 可以在菜单"Windows->Preference" 中输入密钥. 
+
+![zigbee](files/ZB-Introduction-of-EmberZnet-and-AppBuilder/Security-Keys.png)  
+
+建议选择"Save decrypton keys in ISD files", 这样你在传递ISD文件给其他人分析的时候, 就不用再单独发送密钥给他.  
+
+密钥设置好后在下次数据包捕捉生效. 如果你在设置好密钥之间已经捕捉了数据包, 那么你可以把数据包保存为ISD文件, 设置好密钥再打开ISD文件就可以看到解码后的数据包. 
 
 ## 5. 参考
 - [AN1211 Simplicity Studio V4 Installation Methods](https://www.silabs.com/documents/public/application-notes/an1121-headless-builds.pdf)
