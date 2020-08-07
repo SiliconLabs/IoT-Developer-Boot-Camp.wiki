@@ -12,7 +12,6 @@
 |:---- |:----|    
 | 2 hour | [Preparatory Course](Zigbee-Preparatory-Course) |
 
-
 ## One Day Workshop
 | Time | Content |  
 |:---- |:----|    
